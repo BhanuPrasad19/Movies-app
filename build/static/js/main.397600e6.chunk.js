@@ -1,0 +1,2 @@
+(this["webpackJsonpmovies-app"]=this["webpackJsonpmovies-app"]||[]).push([[0],{16:function(t,e,c){"use strict";c.r(e);var n=c(7),o=c(12),s=c(15),a=c(13),j=c.n(a),p=c(6);const b=["component"];e.default=t=>{let e=t.component,c=Object(o.a)(t,b);const a=j.a.get("jwt_token");return Object(p.jsx)(s.b,Object(n.a)(Object(n.a)({},c),{},{render:t=>void 0===a?Object(p.jsx)(s.a,{to:"/login"}):Object(p.jsx)(e,Object(n.a)({},t))}))}}},[[16,1,2]]]);
+//# sourceMappingURL=main.397600e6.chunk.js.map
